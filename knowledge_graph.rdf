@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="http://example.org/kg/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://example.org/kg/TechSoft">
+    <rdf:type rdf:resource="http://example.org/kg/Company"/>
+    <rdfs:label>TechSoft</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/kg/Ahmed">
+    <rdf:type rdf:resource="http://example.org/kg/Person"/>
+    <rdf:type rdf:resource="http://example.org/kg/Employee"/>
+    <ex:worksAt rdf:resource="http://example.org/kg/TechSoft"/>
+    <rdfs:label>Ahmed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/kg/Computer_Science">
+    <rdf:type rdf:resource="http://example.org/kg/Program"/>
+    <rdfs:label>Computer Science</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/kg/Ali">
+    <rdf:type rdf:resource="http://example.org/kg/Person"/>
+    <rdf:type rdf:resource="http://example.org/kg/Student"/>
+    <ex:studentOf rdf:resource="http://example.org/kg/DHA_Suffa_University"/>
+    <ex:studies rdf:resource="http://example.org/kg/Computer_Science"/>
+    <ex:knows rdf:resource="http://example.org/kg/Ahmed"/>
+    <rdfs:label>Ali</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/kg/DHA_Suffa_University">
+    <rdf:type rdf:resource="http://example.org/kg/University"/>
+    <rdfs:label>DHA Suffa University</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>
